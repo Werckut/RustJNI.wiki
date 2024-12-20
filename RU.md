@@ -73,6 +73,8 @@ pub extern "C" fn Java_org_company_RustCalculator_sqrtFn(
 }
 ```
 
+На стороне Java вы будете использовать методы следующим образом:
+
 ```java
 static {
     System.loadLibrary("native_rust");  // Подключаем нашу библиотеку
